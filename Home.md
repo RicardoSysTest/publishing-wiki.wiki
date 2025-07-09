@@ -5,3 +5,7 @@ Welcome to the publishing-wiki wiki!
 3. Three
 
 ## Paragraph
+
+```python
+print("Hello World");
+```
