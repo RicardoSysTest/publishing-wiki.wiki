@@ -1,5 +1,5 @@
 # Pensamiento Critico para una mejor Toma de Decisiones y Toma decisiones
-
+El penamiento Critico es "_el lenguaje de la estrategia_(Stanford Business School)" 
 ## Los 5 Elementos que Quitan el pensamiento Critico en una Compañia
 
 1. Overreliance on authority (Excesiva confianza en la autoridad)
