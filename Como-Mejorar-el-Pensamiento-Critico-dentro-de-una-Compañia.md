@@ -8,7 +8,7 @@
 4. Labels (Etiquetas personas)
 5. Resistance to Change (Resistencia al Cambio)
 
-## 1. ¿Pensamir Criticamente y sus diferencias?
+## 1. ¿Pensar Criticamente y sus diferencias?
 
 ### 1.2 7 Formas de Pensar Criticamente
 ### 1.3 Las condiciones para pensar mas aya de los superficial
