@@ -1,5 +1,3 @@
-# C Sharp
-
 ## Introduction
 To confirm that C# setup is working properly we cant write in the command line the following instruction: 
 ```bash
