@@ -15,7 +15,19 @@ dotnet new console
 Then open the file `Program.cs` and here we will that some line of code are auto-regenerated. 
 ```C#
 using System;
+
+namespace HelloWorld
+{
+  class Program
+  {
+    static void Main(string[] args)
+    {
+      Console.WriteLine("Hello World!");
+    }
+  }
+}
 ```
+An the top we see that file is using `System` which indicates that program will be using code that is in .NET system namespace. Namespaces help us to organize programs and prevent that names that are in other third library code are call. Then we have the class program definition. Because C# is an object oriented language all the code is organized into classes  
 
 ## C# Program Flow
 
