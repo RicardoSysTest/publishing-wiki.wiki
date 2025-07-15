@@ -14,7 +14,7 @@
 
 ## Rutas y Directorios
 
-## Habilidades con Python
+## [Habilidades con Python](https://www.youtube.com/watch?v=QEVZvd1XKAA&t=101s)
 1. Frameworks Modernos
    * FastAPI
       * Creacion API Asynconas de alto Rendimiento
