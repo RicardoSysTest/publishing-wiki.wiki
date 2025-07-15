@@ -8,6 +8,12 @@ Para omenzar con la configuracion de nuestro proyecto necesitamos crear un proye
 ```bash
     npm create tauri-app@latest
 ```
+Al crear el proyecto de Rust el CLI nos va a realziar varias preguntas de la configuracion del proyecto para este proyecto esta es la configuracion que vamos a seguir:
+* 
+Posterioremente una vez configurado nuestro proyecto lo vamos a abrir visual studio code para instalar las despendneciasl node  con el siguiene comando:
+```bash 
+npm install 
+```
 
 ## Snipper Form
 
