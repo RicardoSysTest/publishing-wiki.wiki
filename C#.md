@@ -1,8 +1,14 @@
 # C Sharp
 
 ## Introduction
-Para confirmar si tenemos instalado C# en nuestra pc podemos usar el siguiente comando:
+To confirm that C# setup is working properly we cant write in the comand line the following instruction: 
 ```bash
 dotnet --version
 ```
-Este comando nos regresa la version que C# que tenemos instalada, si hay algun error o no esta instalado esta comando nos generara un error
+If the command return an version number the setup is ok. 
+
+To run some examples in C# we need write the following command promp: 
+```bash
+ dotnet run
+```
+Ensure to be in the root file 
