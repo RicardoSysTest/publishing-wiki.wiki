@@ -1,6 +1,7 @@
 # Application that save snippes codes
 
 * [Source Video](https://www.youtube.com/watch?v=XYH6_GV5KQ0)
+* [Tutorial de Rust](https://www.youtube.com/watch?v=j0zLC_sOLAY)
 Note: Como recomendacion antes de comenzar este proyecto te recomendamos aprender NodeJs, React y Jasvasricpt tmabien algunas base de rust son utiles
 
 ## Project Setup
