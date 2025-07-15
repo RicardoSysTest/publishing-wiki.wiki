@@ -7,7 +7,7 @@ If the command return an version number the setup is ok. To run some examples in
 ```bash
  dotnet run
 ```
-## Overview
+## Hello World
 1. To create a new project in C# we can write the command 
 ```bash
 dotnet new console
@@ -56,6 +56,8 @@ string str = Console.ReadLine();
 Console.WriteLine("Why, hello there " + str);
 ```
    
+## Variables and Data Types
+
 ## Program Flow
 
 ## Strings
