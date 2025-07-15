@@ -7,7 +7,7 @@ If the command return an version number the setup is ok. To run some examples in
 ```bash
  dotnet run
 ```
-## Overview of C#
+## Overview
 1. To create a new project in C# we can write the command 
 ```bash
 dotnet new console
@@ -31,10 +31,10 @@ An the top we see that file is using `System` which indicates that program will 
 
    
 
-## C# Program Flow
+## Program Flow
 
-## C# Strings
+## Strings
 
-## C# Functions
+## Functions
 
-## Object Oriented C#
+## Object Oriented
