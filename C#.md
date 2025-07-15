@@ -27,7 +27,7 @@ namespace HelloWorld
   }
 }
 ```
-An the top we see that file is using `System` which indicates that program will be using code that is in .NET system namespace. Namespaces help us to organize programs and prevent that names that are in other third library code are call. Then we have the class program definition. Because C# is an object oriented language all the code is organized into classes  
+An the top we see that file is using `System` which indicates that program will be using code that is in .NET system namespace. Namespaces help us to organize programs and prevent that names that are in other third library code are call. Then we have the class program definition. Because C# is an object oriented language all the code is organized into classes. Each console program has an entry point and that entry point is name `Main`. So when we start the program the first that we do is go and look for the main entry point. So because this function does not have a return value we declare the function as `void` and the parameters describe for this function is an string arrays call args (arguments)  
 
 ## C# Program Flow
 
