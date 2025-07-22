@@ -1,4 +1,12 @@
 
+# Cascade Style Sheet.
+
+## Link File
+To link a CSS file in the HTML file we use the tag:
+```html
+ <link rel="stylesheet" ref="css/style.css">
+``` 
+In this example we create a link to the file `style.css` and the path is `../css/file`
 
 
 ## Links to Exercise to practice CSS and HTML projects
