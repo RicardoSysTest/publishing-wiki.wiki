@@ -33,4 +33,5 @@ In this example we create a link to the file `style.css` and the path is `../css
 20. [Animated Responsive Navbar](https://www.youtube.com/watch?v=biOMz4puGt8)
 21. [Shoes Webside](https://www.youtube.com/watch?v=mpqWW4rVA9o)
 22. [Crazy 3D Image Slider with CSS](https://www.youtube.com/watch?v=yqaLSlPOUxM)
+23. [Build BENTO GRIDS (GIRD AREAS)](https://www.youtube.com/watch?v=v0o1kV-qfVI)
 
