@@ -1,3 +1,2 @@
-> Django
-> Python
-> HTML
+## Django
+## Python
