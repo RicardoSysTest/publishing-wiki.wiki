@@ -20,7 +20,7 @@ El objetivo de esta guia es tener un documento de referencia que te permite cons
 		```bash
 			py manage.py runserver 
 		```
-## 2. [[Create Django Application]]
+## 2. Create Django Application
   Build your Django Projects allows you to start a project
 1. Create a Django app in a project
 	Para evidar cualquier contratiempo asegurate que la [[Create Django Application]] se ha generado. El siguiente paso sera crear una aplicaion para nuestro proyecto de Django, eso lo haremos con el siguiente comando: 
@@ -228,7 +228,7 @@ El objetivo de esta guia es tener un documento de referencia que te permite cons
 	{% endfor%}
 	```
 
-## 5 [[Building Dynamic Webpages]]
+## 5 Building Dynamic Webpages
 1. Creating dynamic template
 	1. Create a new view in the App folder. 
 		We can start with the import of model
