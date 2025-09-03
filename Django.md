@@ -58,7 +58,7 @@ El objetivo de esta guia es tener un documento de referencia que te permite cons
 		def project(request):
 			return redner(request, '')
 	```
-	 In this point if we want to display html file we need to create  a new folder inside the app call `templates\projects`and here create a new html file `projects.html`.  And  only to firm that everything was set correctly we can write `<h1>Hello World</h1>`.
+	 In this point if we want to display html file, to do that we need to create a new folder inside the app call `templates\projects` and here create a new html file `projects.html`.  To confirm that everything was set correctly set we can write `<h1>Hello World</h1>`.
 
 	Then Return to the file `views` and inside the function add the path:
 	```python
