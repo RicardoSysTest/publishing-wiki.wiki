@@ -70,7 +70,7 @@ El objetivo de esta guia es tener un documento de referencia que te permite cons
 			# return render(request, 'projects/projects.html',{'today':datetime.today()})
  			return render(request, 'projects/projects.html',{})
 	```
-	Finally go to browser and write the path `127.0.0.1:800/projects`. DTL will be responsible to pass the information from template to the interpreter and then to the HTML 
+	Finally go run the command `py manage.py runserver` and open the browser and write the address `127.0.0.1:800/projects`. Django will be responsible to pass the information from template to the interpreter and then to the HTML 
     Django apps and the concept of modularization
 	In the app folder we need to create new file `urls.py`
 	```python
