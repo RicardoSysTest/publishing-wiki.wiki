@@ -1,4 +1,6 @@
-his a standard structure that we are using in our c code.  ([[function prototypes]])
+
+### Prototypes
+This a standard structure that we are using in our c code.  ([[function prototypes]])
 ```c
 #include <stdio.h>
 
