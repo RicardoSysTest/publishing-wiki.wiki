@@ -2,7 +2,7 @@
 
 ## Nesting Loops
 
-## for
+## For
 ```c
 	int main(){
 
