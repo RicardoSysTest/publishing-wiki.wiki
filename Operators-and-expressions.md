@@ -22,11 +22,11 @@
 
 		return 0;
 	}
-	```
+```
 
 El lenguaje C tiene un vocabulario, reglas y una sintaxis. Cuando deficimos vocabulario tenemos caracteres clave que expresan datatypes, functions, expresions and operators. 
  
-  * Data types in C could be: 
+* Data types in C could be: 
 	  * char
 	  * int
 	  * void
