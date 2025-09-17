@@ -5,7 +5,7 @@
 * Control structures (if, switch, loops)
 * [Functions and recursion](https://github.com/RicardoSysTest/publishing-wiki/wiki/Functions-and-recursion)
 * [Arrays, strings, and pointers](https://github.com/RicardoSysTest/publishing-wiki/wiki/Arrays,-strings,-and-pointers)
-* Structures and unions
+* [Structures and unions](https://github.com/RicardoSysTest/publishing-wiki/wiki/Structures-and-unions)
 * Memory management (malloc, free)
 * File I/O operations
 ### 2. Algorithms and Programming Principles
