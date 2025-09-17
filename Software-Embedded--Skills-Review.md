@@ -58,7 +58,7 @@
 * CAN bus: frame structure, arbitration, error handling
 * FlexRay: static vs dynamic segment, synchronization
 * LIN, Ethernet, and other automotive protocols
-##4. Hardware Interfacing
+## 4. Hardware Interfacing
 ### 1. Interfaces
 * GPIO: configuration, input/output modes
 * ADC: resolution, sampling rate, calibration
