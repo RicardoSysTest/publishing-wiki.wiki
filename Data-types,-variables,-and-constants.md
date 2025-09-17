@@ -31,9 +31,7 @@ char grade = 'A';
 * Structure (struct): Groups of different types together
 
 ### 3. Enumeration(enum)
-Used to define a set named integer constants
-
-Enum are integer constanstans and we can use this strucures as remplace of the pre-processor directives:
+Used to define a set named integer constants. Enum are integer constants and we can use this structures as replace of the pre-processor directives:
 ```c
 #define SUNDAY 0;
 #define MONDAY 1;
