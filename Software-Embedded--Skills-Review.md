@@ -18,7 +18,7 @@
 ## 2. Embedded Systems Basics
 ### 1. Hardware Architecture
 * Von Neumann vs Harvard architecture
-* Memory hierarchy (RAM, ROM, Flash)
+* [Memory hierarchy (RAM, ROM, Flash)](https://github.com/RicardoSysTest/publishing-wiki/wiki/Memory-hierarchy-(RAM,-ROM,-Flash))
 * Buses and data flow
 * Clock systems and timing
 ### 2. Microcontrollers
