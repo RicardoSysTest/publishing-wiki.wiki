@@ -4,7 +4,7 @@
 * Operators and expressions
 * Control structures (if, switch, loops)
 * Functions and recursion
-* Arrays, strings, and pointers
+* [Arrays, strings, and pointers]()
 * Structures and unions
 * Memory management (malloc, free)
 * File I/O operations
