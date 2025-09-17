@@ -53,3 +53,106 @@ int main(){
 ```
 
 ## Pointers
+Pointer is a *variable-like* reference that holds  a memory address to another variable, array, etc. Some tasks are performed more easily with pointer `* = indiection operator (value at address)`
+```c
+#include <stdio.h>
+int main(){
+
+	//In c a variable will have addres and value
+	int age = 21;
+
+	/*
+	*We use the p format to display an address.
+	*and amperstand is the address of operator
+	*/
+	printf("address of age: %p\n",&age);
+	// Value of variable age
+	printf("address of age: %d\n",age)
+
+	return 0;
+}
+```
+Now we can create a pointer
+```c
+#include <stdio.h>
+int main(){
+
+	//In c a variable will have addres and value
+	int age = 21;
+	// To create a pointer we need to use the same type variable and
+	// the direction operator as comnventio we use pname_varible
+	int *pAge = &age
+
+	/*
+	*We use the p format to display an address.
+	*and amperstand is the address of operator
+	*/
+	printf("address of age: %p\n",&age);
+	//Display the value of the addres, our pointer will have anddres
+	//but the value store in the pointer will be the adrres of age
+	printf("address of pAge: %p\n",pAge);
+	// Value of variable age
+	printf("address of age: %d\n",age);
+	// Acces to the value of the stored address.(ve a la localidad de memoria y dame el valor que tienes guardado)
+	printf("value at stored address: %d\n",*pAge);
+
+	return 0;
+}
+```
+We can pass a pointer as argument to the function
+
+```c
+#include <stdio.h>
+
+void printAge(int age){
+
+	printf("You are %d year old",age);
+}
+
+int main(){
+
+	//In c a variable will have addres and value
+	int age = 21;
+
+	/*
+	*We use the p format to display an address.
+	*and amperstand is the address of operator
+	*/
+	printf("address of age: %p\n",&age);
+	// Value of variable age
+	printf("address of age: %d\n",age)
+
+	printAge(age);
+
+	return 0;
+}
+```
+Pass pointer as parameter:
+```c
+#include <stdio.h>
+
+void printAge(int *pAge){
+
+	printf("You are %d year old",*pAge);
+}
+
+int main(){
+
+	//In c a variable will have addres and value
+	int age = 21;
+	// Good paracti to assign null if declaring a pointer
+	int *pAge = NULL;
+	pAge = &age;
+	/*
+	*We use the p format to display an address.
+	*and amperstand is the address of operator
+	*/
+	printf("address of age: %p\n",&age);
+	// Value of variable age
+	printf("address of age: %d\n",age)
+
+	printAge(pAge);
+
+	return 0;
+}
+```
