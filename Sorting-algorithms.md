@@ -45,6 +45,26 @@ Selects a 'pivot' element and partitions the other elements into two sub-arrays 
 Recursively sorts the sub-arrays.
 Generally efficient with O(n log n) average-case time complexity, but can degrade to O(n²) in the worst case.
 
+```c
+
+int partition(int arr[], int low, int high) {
+    int pivot = arr[high]; // pivot
+    int i = low - 1;
+
+    for (int j = low; j < high; j++) {
+        if (arr[j] < pivot) {
+            i++;
+            // Swap
+            int temp =            arr[j] = temp;
+        }
+    }
+
+    // Swap pivot
+    int temp = arr[i+1];
+    arr[i+1] = arr[high];
+
+```
+
 ### Heap Sort:
 Uses a binary heap data structure.
 Builds a max-heap (or min-heap) from the array and repeatedly extracts the maximum (or minimum) element.
