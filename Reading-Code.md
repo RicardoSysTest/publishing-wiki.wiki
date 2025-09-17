@@ -1,4 +1,5 @@
 
+## Checklist
 - [ ] 1. Lectura Rapida del Codigo.
 - [ ] 2. Analizar el Propósito General del Código
 - [ ] 3. Desglosar el Código en Bloques Funcionales
