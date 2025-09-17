@@ -61,7 +61,7 @@
 ## 4. Hardware Interfacing
 ### 1. Interfaces
 * GPIO: configuration, input/output modes
-* ADC: resolution, sampling rate, calibration
+* [ADC: resolution, sampling rate, calibration](https://github.com/RicardoSysTest/publishing-wiki/wiki/ADC)
 * UART: baud rate, framing, buffers
 * I2C: addressing, multi-master, clock stretching
 * SPI: master/slave, clock polarity/phase
