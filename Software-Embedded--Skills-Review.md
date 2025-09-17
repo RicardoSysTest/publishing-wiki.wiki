@@ -1,6 +1,6 @@
 ## 1.C Programming
 ### 1. C Language Fundamentals
-* Data types, variables, and constants
+* [Data types, variables, and constants](https://github.com/RicardoSysTest/publishing-wiki/wiki/Data-types,-variables,-and-constants)
 * Operators and expressions
 * Control structures (if, switch, loops)
 * [Functions and recursion](https://github.com/RicardoSysTest/publishing-wiki/wiki/Functions-and-recursion)
