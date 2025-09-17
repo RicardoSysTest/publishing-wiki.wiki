@@ -1,3 +1,4 @@
+```c
 #include <stdio.h>
 
 int test_create(){
