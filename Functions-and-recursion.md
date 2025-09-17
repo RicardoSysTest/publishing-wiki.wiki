@@ -77,3 +77,18 @@ Una función recursiva es aquella que se invoca dentro de sí misma. Para que fu
 
 * Caso base: una condición que detiene la recursión.
 * Llamada recursiva: donde la función se llama a sí misma con un argumento modificado.
+
+### ¿Cuándo usar recursividad?
+
+* Problemas que se pueden dividir en partes más pequeñas (como árboles, listas, etc.)
+* Algoritmos como:
+   * Búsqueda binaria
+   * Fibonacci
+   * Recorrido de árboles
+   * Backtracking (como el problema de las N reinas)
+
+### Consideraciones
+
+* Cada llamada recursiva consume memoria en la pila de ejecución.
+* Si no hay un caso base, puede causar un desbordamiento de pila (stack overflow).
+* A veces, una solución iterativa (con bucles) es más eficiente.
