@@ -3,8 +3,8 @@
 * Data types, variables, and constants
 * Operators and expressions
 * Control structures (if, switch, loops)
-* Functions and recursion
-* [Arrays, strings, and pointers]()
+* [Functions and recursion](https://github.com/RicardoSysTest/publishing-wiki/wiki/Functions-and-recursion)
+* [Arrays, strings, and pointers](https://github.com/RicardoSysTest/publishing-wiki/wiki/Arrays,-strings,-and-pointers)
 * Structures and unions
 * Memory management (malloc, free)
 * File I/O operations
