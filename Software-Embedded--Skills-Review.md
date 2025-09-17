@@ -72,3 +72,4 @@
 * Logic analyzers and oscilloscopes
 * Serial terminal tools (PuTTY, Tera Term)
 * In-circuit emulators and simulators
+* [Reading Code](https://github.com/RicardoSysTest/publishing-wiki/wiki/Reading-Code) 
