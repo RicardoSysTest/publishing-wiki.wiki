@@ -1,3 +1,5 @@
+## Functions
+
 ```c
 #include <stdio.h>
 
@@ -69,3 +71,9 @@ int main(){
 	return 0; 
 }
 ```
+
+## Recursion
+Una función recursiva es aquella que se invoca dentro de sí misma. Para que funcione correctamente, debe tener:
+
+* Caso base: una condición que detiene la recursión.
+* Llamada recursiva: donde la función se llama a sí misma con un argumento modificado.
