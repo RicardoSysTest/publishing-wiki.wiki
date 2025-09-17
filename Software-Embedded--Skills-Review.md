@@ -11,7 +11,7 @@
 ### 2. Algorithms and Programming Principles
 * [Sorting algorithms](https://github.com/RicardoSysTest/publishing-wiki/wiki/Sorting-algorithms)
 * Searching algorithms (linear, binary)
-* Time and space complexity
+* [Time and space complexity](https://github.com/RicardoSysTest/publishing-wiki/wiki/Time-and-space-complexity)
 * Recursion vs iteration
 * Modular programming and code reuse
 * Debugging and optimization techniques
