@@ -42,7 +42,8 @@ enum Day_of_week{
   TUESDAY
 };
 ```
- Because I init SUNDAY with 30, the the following elements will have the previous values +1 `MONDAY = 31` & `TUESDAY = 32`, the other way to declare a list is 
+
+Because I init SUNDAY with 30, the the following elements will have the previous values +1 `MONDAY = 31` & `TUESDAY = 32`, the other way to declare a list is 
 ```c
 typedef enum{/*No tag*/
   MEETING,
