@@ -1,19 +1,14 @@
 ## The C Language
 
-* Mid-Level programming Language
-* Procedural Language
-* Better way to write low-level machine code
-* Transferable between platforms.
-* C Language will have:
-	* Vocabulary: Those are the keyword, data types, expressions, operators and functions
+* Vocabulary: Those are the keyword, data types, expressions, operators and functions
 		* Keywords:  int, char, while, return
 		* Operators: = (equal), != (not equal),  ++(incremental operator)
 		* Datatypes are: `char string[]`, `int index` 
 		* expresions:  `string[index] != '\0'`,`char string[] = "Greetings, human!"`
 		* functions: `main()`, `putchar()`
-	* Syntax: Describe how everything fits together
-	* Rules: Express what happens in which order and help maintain consistency
-	```c
+* Syntax: Describe how everything fits together
+* Rules: Express what happens in which order and help maintain consistency
+```c
 	#include <stdio.h>
 	int main(){
 
