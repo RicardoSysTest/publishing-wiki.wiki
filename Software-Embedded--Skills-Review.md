@@ -47,9 +47,9 @@
 * Mutexes, semaphores, and message queues
 * Deadlock and priority inversion
 ### 3. RTOS Validation & Debugging
-*Trace tools and performance profiling
-*Stack overflow detection
-*Unit testing in embedded systems
+* Trace tools and performance profiling
+* Stack overflow detection
+* Unit testing in embedded systems
 ### 4. Interrupt Service Routines (ISRs)
 * ISR design and best practices
 * Nested interrupts and priority handling
