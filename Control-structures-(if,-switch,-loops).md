@@ -2,7 +2,7 @@
 
 ## Nesting Loops
 
-## For
+### For
 ```c
 	int main(){
 
@@ -22,7 +22,7 @@
 	}
 ```
 
-## While
+### While
 
 ```c
 	#include <stdio.h>
