@@ -8,6 +8,22 @@ Compares adjacent elements and swaps them if they are in the wrong order.
 Repeats passes through the array until no more swaps are needed.
 Simple to understand and implement but generally inefficient for large datasets (O(n²) time complexity).
 
+```c
+void bubbleSort(int arr[], int n) {
+    for (int i = 0; i < n-1; i++) {
+        for (int j = 0; j < n-i-1; j++) {
+            if (arr[j] > arr[j+1]) {
+                // Swap
+                int temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+            }
+        }
+    }
+}
+
+```
+
 ### Selection Sort:
 Finds the minimum (or maximum) element in the unsorted portion of the array.
 Swaps it with the element at the beginning of the unsorted portion.
