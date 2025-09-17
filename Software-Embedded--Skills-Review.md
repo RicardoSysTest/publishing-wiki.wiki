@@ -9,7 +9,7 @@
 * Memory management (malloc, free)
 * File I/O operations
 ### 2. Algorithms and Programming Principles
-* Sorting algorithms (bubble, quick, merge, etc.)
+* [Sorting algorithms (bubble, quick, merge, etc.)](https://github.com/RicardoSysTest/publishing-wiki/wiki/Sorting-algorithms)
 * Searching algorithms (linear, binary)
 * Time and space complexity
 * Recursion vs iteration
