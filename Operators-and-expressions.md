@@ -1,10 +1,9 @@
-* [[Complete Guide to C]]
-## The C Languaje
+## The C Language
 
-* Mid-Level programming Languaje
-* Procedural Languaje
+* Mid-Level programming Language
+* Procedural Language
 * Better way to write low-level machine code
-* Transferible between platforms.
+* Transferable between platforms.
 * C Language will have:
 	* Vocabulary: Those are the keyword, data types, expressions, operators and functions
 		* Keywords:  int, char, while, return
