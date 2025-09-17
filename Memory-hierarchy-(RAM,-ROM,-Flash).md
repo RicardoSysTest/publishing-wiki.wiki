@@ -1,6 +1,6 @@
 
 
-## RAM (Random Access Memory)
+### RAM (Random Access Memory)
 Loses its data when power is turned off. Fast access, ideal for temporary data storage during program execution. size is limited size especially in microcontrollers (e.g., 2 KB to 512 KB). Normally used for stack and heap memory temporary variables Buffers for I/O operations. Example of this application is for a microcontroller runs a program, variables and function calls are stored in RAM. Once the device is powered off, all RAM content is lost.
 
 
