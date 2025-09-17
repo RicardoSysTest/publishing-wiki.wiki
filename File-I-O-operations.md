@@ -4,7 +4,7 @@
 
 int main(){
 	//Creamos un apuntador de ti FILE que llama a la funcion open
-	FILE *pf = fopen("C:\\Users\\uif52594\\Dekstop\\43_C_code\\archive\\Configuration_files.pal", "r");
+	FILE *pf = fopen("C:\\Hello_world.txt", "r");
 
 	//Create a Buffer the read one line at the time
 	char buffer[255];
