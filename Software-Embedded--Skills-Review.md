@@ -33,7 +33,7 @@
 * External interrupts
 ### 4. C for Embedded
 * Register-level programming
-* Bitwise operations
+* [Bitwise operations](https://github.com/RicardoSysTest/publishing-wiki/wiki/Bitwise-operations)
 * Memory-mapped I/O
 * Startup code and linker scripts
 ## 3. RTOS Concepts
