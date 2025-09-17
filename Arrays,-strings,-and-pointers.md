@@ -53,7 +53,7 @@ int main(){
 ```
 
 ## Pointers
-Pointer is a *variable-like* reference that holds  a memory address to another variable, array, etc. Some tasks are performed more easily with pointer `* = indiection operator (value at address)`
+Pointer is a *variable-like* reference that holds  a memory address to another variable, array, etc. Some tasks are performed more easily with pointer `* = indirection operator (value at address)`
 ```c
 #include <stdio.h>
 int main(){
