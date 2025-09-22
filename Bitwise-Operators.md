@@ -1,6 +1,15 @@
-Data manipulation at binary level
+## Data manipulation at binary level
 
-* **Bitwise AND (`&`):** Compares each bit of two numbers. If both bits are 1, the result is 1; otherwise, it's 0. 
+The C language has six Bitwise Operators that work with integer values to manipulate them at the binary level. The four covered are: 
+
+1. Bitwise AND(&): 
+2. Bitwise Inclusive OR (|): 
+3. Bitwise Exclusive OR(^): 
+	Be aware that the carrot or hat character is the Bitwise exclusive OR operator. In many programming languages, this is the power or exponentiation operator, not so in C, which uses a function to raise a value to a specific power
+4. One's compliment(~): 
+
+
+### **Bitwise AND (`&`):** Compares each bit of two numbers. If both bits are 1, the result is 1; otherwise, it's 0. 
 It's like a filter that only allows matching bits to pass through. The Bitwise AND operator works as mask to filter out bits
 ```c
  a      =  01010101
@@ -143,15 +152,7 @@ char binString(unsigned short number_hex)
 ```
 
 
-The C language has six Bitwise Operators that work with integer values to manipulate them at the binary level. 
 
-The four covered in this video are: 
-
-1. Bitwise AND(&): 
-2. Bitwise Inclusive OR (|): 
-3. Bitwise Exclusive OR(^): 
-	Be aware that the carrot or hat character is the Bitwise exclusive OR operator. In many programming languages, this is the power or exponentiation operator, not so in C, which uses a function to raise a value to a specific power
-4. One's compliment(~): 
 
 To demonstrate how these Bitwise Operators work, I'm using a function in the exercise files called binString. It takes an integer value as input and returns a string of ones and zeros to represent bits in a value. 
 ```c
