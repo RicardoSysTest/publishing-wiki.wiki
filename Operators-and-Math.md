@@ -5,7 +5,7 @@
 3. Obeying the order of precedence
 4. Working with relation Operators
 5. Using Logical Operator
-6. Bitwise Operators
+6. [Bitwise Operators](https://github.com/RicardoSysTest/publishing-wiki/wiki/Bitwise-Operators)
 7. Shifting Bits
 8. Unary Operators
 
