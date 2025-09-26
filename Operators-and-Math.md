@@ -1,5 +1,14 @@
 ## The C Language
 
+1. Working with Math
+2. Using assignment Operators
+3. Obeying the order of precedence
+4. Working with relation Operators
+5. Using Logical Operator
+6. Bitwise Operators
+7. Shifting Bits
+8. Unary Operators
+
 * Vocabulary: Those are the keyword, data types, expressions, operators and functions
 		* Keywords:  int, char, while, return
 		* Operators: = (equal), != (not equal),  ++(incremental operator)
