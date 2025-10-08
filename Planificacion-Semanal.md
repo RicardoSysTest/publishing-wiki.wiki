@@ -1,7 +1,30 @@
 
-## Sistema
+## Fundamentos del Metodo
+*  Vaciar la Mente: Externalizar las tareas pendientes pare reducir la anciedad y reducir recursos mentales
+*  Ley de Parkinson: El trabajo se expande hasta llenar el tiempo disponible. Si tu semana no tiene un margen definido cada tarea se debora el tiempo
+*  Marcas de Tiempo (Temporal Marks):  Puentes Temporales. Domingo por la tarde es el momento para planear tu semana
+*  Revision Semanal: Hacer un chequeo los viernes para hacer correciones la ultima hora.
+
+## Metodos
 1. Define tu objetivo
 2. Haz un inventario de Tareas
 3. Diseña tu horario Semanal
 4. Revisa y Ajusta Diariamente
 5. Cierre Semanal y Celebracion
+
+## 1 Define tu objetivo
+Un Objetivo claro. Tener una frase ambiciosa y posteriormente convertirla a activades a realizar cada semana. Para ello vamos a convertir un objetivo a resultados claves medibles que vencen en el calendario (metodo OKR). 
+Establecer y Medir objectivos: 
+ 1. Escribe el Objetivo de la semana. 
+ 2. Definir tres resultados clave. Acciones con numeros y fechas. 
+    |#|Tarea|Fehca Limite|
+    |---|---|---|
+ 3. Hacer los visible. 
+
+## 2. Haz un inventario de Tareas
+
+## 3. Diseña tu horario Semanal
+
+## 4. Revisa y Ajusta Diariamente
+
+## 5. Cierre Semanal y Celebracion
