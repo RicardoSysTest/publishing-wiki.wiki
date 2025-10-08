@@ -44,6 +44,6 @@ Tener un Checklist:
 ## 5. Cierre Semanal y Celebracion
 Que fallo o no funciono y que si se esta logrando. Abre tus KR de la semana y consolidad el resultado. Revisa los colores: 
 
-1 verdes buscar nuevas tareas.
-2.amariilas continua la siguiente semana.
+1. verdes buscar nuevas tareas.
+2. amariilas continua la siguiente semana.
 3. revisar donde esta el problema.
