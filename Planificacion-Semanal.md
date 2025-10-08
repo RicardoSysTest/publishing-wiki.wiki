@@ -20,9 +20,9 @@ Establecer y Medir objectivos:
  2. Definir tres resultados clave. Acciones con numeros y fechas. 
     |#|Tarea|Fehca Limite|
     |---|---|---|
-    |01|Estudiar 3 horas programacion en C|10/10/2025|
-    |02|Hacer un programa de estudio de los temas a aprender para programar en C|10/10/2025|
-    |03|Instalar Compilador|10/10/2025|
+    |01|Estudiar 3 horas programacion en C|17:00 10/10/2025|
+    |02|Hacer un programa de estudio de los temas a aprender para programar en C|20:00 08/10/2025|
+    |03|Instalar Compilador|20:00 10/10/2025|
  3. Hacer los visible. 
 
 ## 2. Haz un inventario de Tareas
