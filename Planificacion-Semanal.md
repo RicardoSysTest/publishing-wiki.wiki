@@ -24,9 +24,8 @@ Establecer y Medir objectivos:
     |02|Hacer un programa de estudio de los temas a aprender para programar en C|20:00 08/10/2025|
     |03|Instalar Compilador|20:00 10/10/2025|
  3. Hacer lo visible. Definir un lugar donde puedes estar revisiando y viendo estos resultados
-
 ## 2. Haz un inventario de Tareas
-
+Anota todo lo que ronda tu mente, *anota sin filto*. Todo aquello relacionado a los resultados semanales se guarda en su carpeta correspondiente. Esl resto de anotaciones se aplazan si no son prioritarias  y se anotan en el calendario si son recordatorios. Y se guardan si pueden ser utiles en el futuro o en su eliminan si no sirven para nada. Es importante tener esta lista visible y accesible.
 ## 3. Diseña tu horario Semanal
 
 ## 4. Revisa y Ajusta Diariamente
