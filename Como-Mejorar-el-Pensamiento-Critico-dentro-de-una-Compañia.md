@@ -3,7 +3,7 @@ El penamiento Critico es "_el lenguaje de la estrategia_ (Stanford Business Scho
 
  * ¿Como podemor averiguar si esto es realmente cierto?
  
-Diremos que el pensamiento critico sera aquel que se enfoca en validar la exactituda de la informacion, revisar la evidencia y si esta se puede respaldar con algun argumento o se busca suposiciones o sesgos.
+Diremos que el pensamiento critico sera aquel que se enfoca en validar la exactitud de la informacion, revisar la evidencia y si esta se puede respaldar con algun argumento o se busca suposiciones o sesgos.
 
 ### **Pensamiento Creativo**
 ### **Pensamiento Estrategico**
