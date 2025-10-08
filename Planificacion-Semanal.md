@@ -24,10 +24,21 @@ Establecer y Medir objectivos:
     |02|Hacer un programa de estudio de los temas a aprender para programar en C|20:00 08/10/2025|
     |03|Instalar Compilador|20:00 10/10/2025|
  3. Hacer lo visible. Definir un lugar donde puedes estar revisiando y viendo estos resultados
+
 ## 2. Haz un inventario de Tareas
 Anota todo lo que ronda tu mente, *anota sin filto*. Todo aquello relacionado a los resultados semanales se guarda en su carpeta correspondiente. Esl resto de anotaciones se aplazan si no son prioritarias  y se anotan en el calendario si son recordatorios. Y se guardan si pueden ser utiles en el futuro o en su eliminan si no sirven para nada. Es importante tener esta lista visible y accesible.
+
 ## 3. Diseña tu horario Semanal
+1. Asigna un tema principal a cada dia laborable
+2. Elige bloques coherentes con tu rol y tus OKR, con ello define bloques para hacer cosas releacionadas a un tema semanal. 
+3. Hacer lo que importa y darle una dia y hora a la semana.
 
 ## 4. Revisa y Ajusta Diariamente
+Tener un Checklist:
+  1. Reserva dos minutos por la noche al finalizar el dia y preguntate que porcentaje he avanzado:
+      * Verde si has progresado segun lo previsto.
+      * Amarillo si vas lento de los esperado
+      * Rojo si estas bloqueado y hay riesgo que nose cumpla. Asegurate de tenera la causa.
+  2. Reprograma las actividades 
 
 ## 5. Cierre Semanal y Celebracion
