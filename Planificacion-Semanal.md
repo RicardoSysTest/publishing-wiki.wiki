@@ -15,10 +15,14 @@
 ## 1 Define tu objetivo
 Un Objetivo claro. Tener una frase ambiciosa y posteriormente convertirla a activades a realizar cada semana. Para ello vamos a convertir un objetivo a resultados claves medibles que vencen en el calendario (metodo OKR). 
 Establecer y Medir objectivos: 
- 1. Escribe el Objetivo de la semana. 
+ 1. Escribe el Objetivo de la semana.
+    * **Aprender a programar en C** 
  2. Definir tres resultados clave. Acciones con numeros y fechas. 
     |#|Tarea|Fehca Limite|
     |---|---|---|
+    |01|Estudiar 3 horas programacion en C|10/10/2025|
+    |02|Hacer un programa de estudio de los temas a aprender para programar en C|10/10/2025|
+    |03|Instalar Compilador|10/10/2025|
  3. Hacer los visible. 
 
 ## 2. Haz un inventario de Tareas
