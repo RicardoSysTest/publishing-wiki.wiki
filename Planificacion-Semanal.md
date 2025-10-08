@@ -23,7 +23,7 @@ Establecer y Medir objectivos:
     |01|Estudiar 3 horas programacion en C|17:00 10/10/2025|
     |02|Hacer un programa de estudio de los temas a aprender para programar en C|20:00 08/10/2025|
     |03|Instalar Compilador|20:00 10/10/2025|
- 3. Hacer los visible. 
+ 3. Hacer lo visible. Definir un lugar donde puedes estar revisiando y viendo estos resultados
 
 ## 2. Haz un inventario de Tareas
 
