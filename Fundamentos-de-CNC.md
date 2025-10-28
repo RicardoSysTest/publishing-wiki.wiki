@@ -1,0 +1,10 @@
+Las estrategias de maquinado se enfocan en optimizar la producción mediante la planificación del proceso, el control de los parámetros de corte, la selección de herramientas adecuadas y el mantenimiento preventivo. Las estrategias principales incluyen el desbaste para eliminar gran parte del material, el acabado para obtener la forma final y la creación de trayectorias que minimicen el desgaste de la herramienta y maximicen la eficiencia del corte, como el fresado trocoidal y las estrategias de potencia de corte. 
+
+Estrategias de planeación y optimización
+Simulación: Usar software para simular el proceso antes de la fabricación, ayudando a identificar parámetros de corte ideales y prever el comportamiento del material.
+Optimización de parámetros: Ajustar variables como la velocidad de corte, el avance y la profundidad de corte según el material, la herramienta y la máquina.
+Preparación de la máquina: Inspeccionar y asegurar que las herramientas, sus longitudes y configuraciones sean correctas antes de comenzar. 
+Estrategias de corte
+[Desbaste](https://www.google.com/search?q=Desbaste&rlz=1C1GCEJ_enMX1026MX1026&oq=Estrategias+de+maquinado&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIKCAIQABiABBiiBDIKCAMQABiABBiiBDIKCAQQABiABBiiBDIHCAUQABjvBdIBCDcwNDBqMGo0qAIAsAIB&sourceid=chrome&ie=UTF-8&mstk=AUtExfAbr5dbhRmfyTnMG0NA0GtEMc6iM69TdaTqrWxL4IcXdysgbg5g9exazWrNHPBRpkYTxnrzFsLRqi5b8OTYlSuimRrzLeDF286MPDny76Tc1DcperSfssFkcsRdpoK4HIg&csui=3&ved=2ahUKEwiy8M2y7MaQAxXlKUQIHbGnAN4QgK4QegQIBhAB) y acabado: Se utilizan diferentes estrategias para cada etapa; por ejemplo, el desbaste puede usar una estrategia de potencia de corte para eliminar material rápidamente, mientras que el acabado utiliza trayectorias más finas.
+Fresado trocoidal: Mueve la herramienta en movimientos circulares para aprovechar la capacidad de corte del inserto y reducir el desgaste en esquinas.
+Movimientos de corte eficientes: Utilizar cortes en zigzag o adaptables para cubrir el área de trabajo, minimizar retracciones y optimizar la trayectoria general de la herramienta.
