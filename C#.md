@@ -10,9 +10,15 @@ If the command return an version number the setup is ok. To run some examples in
 ## Hello World
 1. To create a new project in C# we can write the command 
 ```bash
-dotnet new console
+dotnet new console -o app
 ```
-Then open the file `Program.cs` and here we will that some line of code are auto-regenerated. 
+This will create folder call `app` and inside we will have a object folder and a file cofiguration `app.csproj` and finally a file call `Program.cs` To print the first line of code open the file `Program.cs` and here we need to write:
+```C#
+Console.WriteLine("Hello World")
+``` 
+Execute the code writing in the console `cd app` to be inside the app folder and then execute the program with the command `dotnet run`. This will generate a new folder call `bin` were the executable file will be generated
+
+
 ```C#
 using System;
 
