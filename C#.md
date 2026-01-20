@@ -7,8 +7,8 @@ If the command return an version number the setup is ok. To run some examples in
 ```bash
  dotnet run
 ```
-## Hello World
-1. To create a new project in C# we can write the command 
+## 1.Hello World
+To create a new project in C# we can write the command 
 ```bash
 dotnet new console -o app
 ```
@@ -18,6 +18,9 @@ Console.WriteLine("Hello World")
 ``` 
 Execute the code writing in the console `cd app` to be inside the app folder and then execute the program with the command `dotnet run`. This will generate a new folder call `bin` were the executable file will be generated
 
+## 2. Variables
+C# is a strong type languages that means that we need to define the type of each variable during the compilation. 
+---
 
 ```C#
 using System;
