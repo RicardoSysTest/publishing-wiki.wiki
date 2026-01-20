@@ -65,3 +65,6 @@ Console.WriteLine("Why, hello there " + str);
 ## Functions
 
 ## Object Oriented
+
+## Fuente de informacion
+* [Aprende C#](https://www.youtube.com/watch?v=axHut2e84fc)
