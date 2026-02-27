@@ -1,4 +1,6 @@
 
+## Runnig an Electron App
+
 1. Start by creating a folder and initializing an npm package within it with `npm init`
 2. Install Electron into your app's devDependencies `npm install electron --save-dev` 
 3. Before creating your first Electron app, use a trivial script to ensure your main process entry point is configured correctly. Create a index.js file in the root folder of your project with a single line of code:
@@ -24,3 +26,28 @@
 }
 ```
 4. Execute the command `npm run start`
+
+## Loading a web page into a BrowserWindow
+In Electron, each window displays a web page that can be loaded either from a local HTML file or a remote web address. For this example, you will be loading in a local file. Start by creating a barebones web page in an index.html file in the root folder of your project:
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <meta
+      http-equiv="X-Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <title>Hello from Electron renderer!</title>
+  </head>
+  <body>
+    <h1>Hello from Electron renderer!</h1>
+    <p>👋</p>
+  </body>
+</html>
+```
