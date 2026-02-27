@@ -6,7 +6,7 @@
    console.log(`Hello from Electron`);
 ```
 4.To execute this script, add `electron .` to the start command in the `scripsts` field of your package.json. This command will tell the Electron executable to look for the main script in the current directory and run it in dev mode:
-``js
+```js
 {
   "name": "my-electron-app",
   "version": "1.0.0",
@@ -22,4 +22,4 @@
     "electron": "23.1.3"
   }
 }
-``
+```
