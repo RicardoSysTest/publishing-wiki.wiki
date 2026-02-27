@@ -80,3 +80,14 @@ const { app, BrowserWindow } = require('electron')
 ```
 
 ### Writting a reusable function to istantaite windows
+The `createWindow` function loads your web page into a new BrowerWindow instance:
+```js
+const createWindow = () => {
+  const win = new BrowserWindow({
+    width: 800,
+    height: 600
+  })
+
+  win.loadFile('index.html')
+}
+```
