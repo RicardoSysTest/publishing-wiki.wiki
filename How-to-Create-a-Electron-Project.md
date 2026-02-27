@@ -51,3 +51,20 @@ In Electron, each window displays a web page that can be loaded either from a lo
   </body>
 </html>
 ```
+Now that you have a web page, you can load it into an Electron [BrowserWindow](https://www.electronjs.org/docs/latest/api/browser-window). Replace the contents of your index.js file with the following code. We will explain each highlighted block separately:
+```js
+const { app, BrowserWindow } = require('electron')
+
+const createWindow = () => {
+  const win = new BrowserWindow({
+    width: 800,
+    height: 600
+  })
+
+  win.loadFile('index.html')
+}
+
+app.whenReady().then(() => {
+  createWindow()
+})
+```
