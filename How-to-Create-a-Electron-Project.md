@@ -68,3 +68,15 @@ app.whenReady().then(() => {
   createWindow()
 })
 ```
+
+### Import Module
+```js
+/*
+* Importing two Electron modules:
+   - app          => Control the application event lifecycle
+   -BrowserWindow => Creates and manages app window.
+*/
+const { app, BrowserWindow } = require('electron')
+```
+
+### Writting a reusable function to istantaite windows
