@@ -1,7 +1,7 @@
 
 1. Start by creating a folder and initializing an npm package within it with `npm init`
 2. Install Electron into your app's devDependencies `npm install electron --save-dev` 
-3. Before creating your first Electron app, use a trivial script to ensure your main process entry point is configured correctly. Create a main.js file in the root folder of your project with a single line of code:
+3. Before creating your first Electron app, use a trivial script to ensure your main process entry point is configured correctly. Create a index.js file in the root folder of your project with a single line of code:
 ```js
    console.log(`Hello from Electron`);
 ```
