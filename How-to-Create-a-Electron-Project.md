@@ -23,3 +23,4 @@
   }
 }
 ```
+4. Execute the command `npm run start`
