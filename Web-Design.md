@@ -60,6 +60,9 @@ article{
 ```
 Para el caso de las imagenes habra un punto en el que al redimensionar la ventana la imagen sera mayor que la ventana haciendo que la imagen salga del conetendor. Para evitar esto diremos que todas las imagenes tendran una anchura del 100%
 ```css
+img{
+    max-width: 100%;
+}
 
 .content{
     display: flex;
@@ -77,10 +80,6 @@ Para el caso de las imagenes habra un punto en el que al redimensionar la ventan
 
 .secundario{
     width: 40%;
-}
-
-img{
-    max-width: 100%;
 }
 
 article{
