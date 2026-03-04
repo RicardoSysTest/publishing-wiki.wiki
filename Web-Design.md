@@ -7,7 +7,7 @@
 La propiedad float nos permite crear retículas para crear dos bloques uno a lado del otro. Sin embargo, los bloques que flotan no se llevan del todo bien con los elementos que no flotan, así que es necesario que se combinen con otras técnicas que ahora veremos. 
 
 Primero partiremos el problema de tener un alto fijo. Cuando hacemos esto dentro de un contenedor el texto arrevasara al contenedor y sobresaldra
-````html
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -27,7 +27,7 @@ Primero partiremos el problema de tener un alto fijo. Cuando hacemos esto dentro
     </div>
 </body>
 </html>
-````
+```
 ```css
 
 .box{
@@ -41,9 +41,9 @@ Primero partiremos el problema de tener un alto fijo. Cuando hacemos esto dentro
     width: 100px;
 }
 ```
-Si usamos la propiedad `overflow: hidden` el contenido excedente se ocultara, los parametros que le podemos dar a overflow seran: scroll, hidden, auto y visible.   
+Si usamos la propiedad `overflow: hidden` el contenido excedente se ocultara, los parametros que le podemos dar a overflow seran: scroll, hidden, auto y visible. 
+  
 ```css
-
 .box{
     height: 200px;
     background-color: wheat;
@@ -84,7 +84,8 @@ Ahora coloquemos un segundo elemento de bloque. Para hacer que un bloque se situ
 </body>
 </html>
 ```
-````css
+
+```css
 
 .box{
     background-color: wheat;
@@ -92,8 +93,6 @@ Ahora coloquemos un segundo elemento de bloque. Para hacer que un bloque se situ
     float: left;
     width: 200px;
 }
-
-
 ```
 ### Estructuras Flexibles
 Para conseguir una estructura que se adapate a los diferentes tipos de pantalla usamos las anchuras en porcentaje. 
