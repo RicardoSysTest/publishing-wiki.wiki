@@ -4,7 +4,7 @@ Aprenderemos las bases del lenguaje
 # Introduccion
 JavaScript nace como un lenguaje que se usa en el navegador web, pero hoy en dia lo podemos usar afuera como en una aplicasion de escritorio o servidor. Para poder tener un poco mas nocion de esto vamos a usar `nodejs` para usarlo como si estuvieramos usando python o c.  Por el momento no entraremos en detalle pero nos enfocaremos en crear un proyecto de node para usarlo Javascript en un consola.
 
-# Set-Up (Configuracion del proyecto)
+## Set-Up (Configuracion del proyecto)
 
 1. Inicializa un proyecto de node con el comando:
 ```bash
@@ -35,6 +35,38 @@ npm init -y
 },
 ```
  Y ahora tendemos que escribir el comando `npm run dev`
+
+## Tipos de datos
+```js
+   /*=== TIPOS DE DATOS ===*/
+   // Numeros (Number)
+   console.log(10000);       //Enteros
+   console.log(3.141516);    //Decimales
+   console.log(-2.3);        //Negativos
+
+   // String ==> Cadena de caracteres
+   console.log("This is a string");  // Comidllas dobles
+   console.log('This is a string');  // Comillas simples "I'm"
+
+   // Booleanos o logico (Boolean)
+   console.log(true);
+   console.log(false);
+
+   // Arreglo (Array)
+   ['joe', 'ryan', 'martha']
+   [1,2,3]
+   [true, false, true, false]
+
+   //Objetos (object) => Representacion de un objeto en la vida real
+   {
+       "name": 'Ryan',
+       "peso":  82.6,
+       "edad": 39,
+       "altura": 1.76,
+       "hombre": true,
+       "friends": ['Miguel', 'Roberto', 'Elsa']
+   }
+```
 
 ## Fuente de Informacion
 * [Tu Primer aplicacion de Nodejs desde Zero](https://www.youtube.com/watch?v=OVESuyVoPkI&t=135s)
