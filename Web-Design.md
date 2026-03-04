@@ -3,6 +3,8 @@
 
 ## Estructuras Web-Responsive
 
+### Display
+
 ### Floats
 La propiedad float nos permite crear retículas para crear dos bloques uno a lado del otro. Sin embargo, los bloques que flotan no se llevan del todo bien con los elementos que no flotan, así que es necesario que se combinen con otras técnicas que ahora veremos. 
 
