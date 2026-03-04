@@ -96,6 +96,52 @@ Ahora coloquemos un segundo elemento de bloque. Para hacer que un bloque se situ
     width: 200px;
 }
 ```
+Si hacemos que estos elementos floten a la derecha, haremos que estos elementos se intercambien entre si ademas de colocarse a la derecha. Cambiemos nuestro ejemplo con la siguiente estructura y les colocaremos una clase llamada parrafo. Daremos una ancura del 50% y diremos que floten a la derecha.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+
+        <div>
+                <p class="parrafo">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, molestiae! Atque, debitis distinctio sint vel magnam necessitatibus corporis ullam incidunt magni non saepe cum. Placeat excepturi animi cumque aut. Est?</p>
+                <p class="parrafo">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, molestiae! Atque, debitis distinctio sint vel magnam necessitatibus corporis ullam incidunt magni non saepe cum. Placeat excepturi animi cumque aut. Est?</p>
+        </div>
+</body>
+</html>
+```
+```css
+
+div{
+    background-color: wheat;
+    border: 1px solid black;
+}
+
+.parrafo{
+    float: left;
+    width: 50%;
+}
+```
+Lo que ha pasado aqui es que el div contenedor ha colapsado. Para ello tendremos que limpiar los floats para ellos le diremos al div contenedor que tenga un `overflow: hidden`:
+```css
+
+div{
+    background-color: wheat;
+    border: 1px solid black;
+    overflow: hidden;
+}
+
+.parrafo{
+    float: left;
+    width: 50%;
+}
+```
+
 ### Estructuras Flexibles
 Para conseguir una estructura que se adapate a los diferentes tipos de pantalla usamos las anchuras en porcentaje. 
 ```html
