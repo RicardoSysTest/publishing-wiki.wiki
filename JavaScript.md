@@ -53,20 +53,22 @@ npm init -y
    console.log(false);
 
    // Arreglo (Array)
-   ['joe', 'ryan', 'martha']
-   [1,2,3]
-   [true, false, true, false]
+   console.log(['joe', 'ryan', 'martha']);
+   console.log([1,2,3]);
+   console.log([true, false, true, false]);
 
    //Objetos (object) => Representacion de un objeto en la vida real
-   {
+   console.log({
        "name": 'Ryan',
        "peso":  82.6,
        "edad": 39,
        "altura": 1.76,
        "hombre": true,
        "friends": ['Miguel', 'Roberto', 'Elsa']
-   }
+   });
 ```
+
+## Variables
 
 ## Fuente de Informacion
 * [Tu Primer aplicacion de Nodejs desde Zero](https://www.youtube.com/watch?v=OVESuyVoPkI&t=135s)
