@@ -55,6 +55,44 @@ Si usamos la propiedad `overflow: hidden` el contenido excedente se ocultara, lo
     width: 100px;
     overflow: hidden;
 }
+```
+Ahora coloquemos un segundo elemento de bloque. Para hacer que un bloque se situe a lado de otro bloque agregaremos la propiead de float y les diremos que floten hacia la izquierda:
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="content">
+        <div class="principal box">
+            <article>
+                <h2>Principal</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, molestiae! Atque, debitis distinctio sint vel magnam necessitatibus corporis ullam incidunt magni non saepe cum. Placeat excepturi animi cumque aut. Est?</p>
+            </article>
+        </div>
+        <div class="secundario box">
+            <article>
+                <h2>Secundario</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, molestiae! Atque, debitis distinctio sint vel magnam necessitatibus corporis ullam incidunt magni non saepe cum. Placeat excepturi animi cumque aut. Est?</p>
+            </article>
+        </div>
+    </div>
+</body>
+</html>
+```
+````css
+
+.box{
+    background-color: wheat;
+    border: 2px solid blue;
+    float: left;
+    width: 200px;
+}
+
 
 ```
 ### Estructuras Flexibles
