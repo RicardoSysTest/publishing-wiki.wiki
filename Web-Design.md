@@ -40,8 +40,23 @@ Primero partiremos el problema de tener un alto fijo. Cuando hacemos esto dentro
 .principal{
     width: 100px;
 }
-``` 
+```
+Si usamos la propiedad `overflow: hidden` el contenido excedente se ocultara, los parametros que le podemos dar a overflow seran: scroll, hidden, auto y visible.   
+```css
 
+.box{
+    height: 200px;
+    background-color: wheat;
+    border: 2px solid blue;
+    padding: 5px;
+}
+
+.principal{
+    width: 100px;
+    overflow: hidden;
+}
+
+```
 ### Estructuras Flexibles
 Para conseguir una estructura que se adapate a los diferentes tipos de pantalla usamos las anchuras en porcentaje. 
 ```html
