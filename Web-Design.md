@@ -3,6 +3,44 @@
 
 ## Estructuras Web-Responsive
 
+### Floats
+La propiedad float nos permite crear retículas para crear dos bloques uno a lado del otro. Sin embargo, los bloques que flotan no se llevan del todo bien con los elementos que no flotan, así que es necesario que se combinen con otras técnicas que ahora veremos. 
+````html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="content">
+        <div class="principal box">
+            <article>
+                <h2>Principal</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, molestiae! Atque, debitis distinctio sint vel magnam necessitatibus corporis ullam incidunt magni non saepe cum. Placeat excepturi animi cumque aut. Est?</p>
+            </article>
+        </div>
+    </div>
+</body>
+</html>
+````
+```css
+
+.box{
+    height: 200px;
+    background-color: wheat;
+    border: 2px solid blue;
+    padding: 5px;
+}
+
+.principal{
+    width: 100px;
+}
+```
+Primero partiremos el problema de tener un alto fijo. Cuando hacemos esto dentro de un contenedor el texto arrevasa el contenedor 
+
 ### Estructuras Flexibles
 Para conseguir una estructura que se adapate a los diferentes tipos de pantalla usamos las anchuras en porcentaje. 
 ```html
