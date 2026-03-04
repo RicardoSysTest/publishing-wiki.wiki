@@ -26,4 +26,15 @@ npm init -y
 ```bash
    npx nodemon src/indes.js
 ``` 
-El comando npx es necesario cuando tenemos modulos que hemos instalado localmente
+ El comando npx es necesario cuando tenemos modulos que hemos instalado localmente.
+
+6. Para evitar estar re-escribiendo contamente en el package json vamos a escribir nuestor propio scrib:
+```js
+   "scripts":{
+   "dev":"nodemon src/index.js"
+},
+```
+ Y ahora tendemos que escribir el comando `npm run dev`
+
+## Fuente de Informacion
+* [Tu Primer aplicacion de Nodejs desde Zero](https://www.youtube.com/watch?v=OVESuyVoPkI&t=135s)
