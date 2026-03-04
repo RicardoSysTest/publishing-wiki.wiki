@@ -38,3 +38,4 @@ npm init -y
 
 ## Fuente de Informacion
 * [Tu Primer aplicacion de Nodejs desde Zero](https://www.youtube.com/watch?v=OVESuyVoPkI&t=135s)
+* [Javascript para Principiantes](https://www.youtube.com/watch?v=RqQ1d1qEWlE&t=900s)
