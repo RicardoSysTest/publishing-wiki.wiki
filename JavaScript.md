@@ -1,0 +1,29 @@
+
+Aprenderemos las bases del lenguaje
+
+# Introduccion
+JavaScript nace como un lenguaje que se usa en el navegador web, pero hoy en dia lo podemos usar afuera como en una aplicasion de escritorio o servidor. Para poder tener un poco mas nocion de esto vamos a usar `nodejs` para usarlo como si estuvieramos usando python o c.  Por el momento no entraremos en detalle pero nos enfocaremos en crear un proyecto de node para usarlo Javascript en un consola.
+
+# Set-Up (Configuracion del proyecto)
+
+1. Inicializa un proyecto de node con el comando:
+```bash
+npm init -y
+```
+2. Creamos una carpeta llamada `src` por la abraviacion de source  y dentro creamos un nuevo archivo llamado `index.js`  y dentro vamos a escribir nuestra primer linea de codigo en java script que sera nuestro hello world:
+```js
+   console.log("Hello World");
+```
+3. Para ejecutar este archivo en la consola escribimos el siguiente comando:
+```bash
+   node src/index.js
+```
+4. Vamos a instalar una dependencia de desarrollo llamada `nodemon`, el cual nos va a ayudar a ejecutar el codigo cada que loe ejecutamos:
+```bash
+   npm i nodemon -D
+```
+5. Una vez instalados usaremos el siguiente comando para ejecutar constamente nuestro codigo: 
+```bash
+   npx nodemon src/indes.js
+``` 
+El comando npx es necesario cuando tenemos modulos que hemos instalado localmente
